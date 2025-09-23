@@ -1,0 +1,7 @@
+* text=auto
+*.blade.php linguist-language=HTML
+*.php diff=php
+*.scss linguist-language=CSS
+*.ts text eol=lf
+*.js text eol=lf
+*.svelte text eol=lf
