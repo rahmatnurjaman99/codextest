@@ -1,7 +1,7 @@
 <script>
-  import AuthLayout from '../../Layouts/AuthLayout.svelte';
+  import AuthLayout from '@layouts/AuthLayout.svelte';
   import { Button, Label, TextInput } from 'flowbite-svelte';
-  import InputError from '../../Components/InputError.svelte';
+  import InputError from '@components/InputError.svelte';
   import { Link, useForm } from '@inertiajs/svelte';
 
   const form = useForm({

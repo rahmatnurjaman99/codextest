@@ -2,15 +2,23 @@ import forms from '@tailwindcss/forms';
 import flowbitePlugin from 'flowbite/plugin';
 import defaultTheme from 'tailwindcss/defaultTheme';
 
+const contentGlobs = [
+    './resources/views/**/*.blade.php',
+    './resources/js/**/*.{svelte,js,ts}',
+    './storage/framework/views/*.php',
+    './vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php',
+    './node_modules/flowbite-svelte/**/*.{html,js,svelte,ts}',
+    './node_modules/flowbite/**/*.{js,ts}',
+];
+
 export default {
-    content: [
-        './resources/views/**/*.blade.php',
-        './resources/js/**/*.{svelte,js,ts}',
-        './storage/framework/views/*.php',
-        './vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php',
-        './node_modules/flowbite-svelte/**/*.{html,js,svelte,ts}',
-        './node_modules/flowbite/**/*.{js,ts}'
-    ],
+    darkMode: 'class',
+    future: {
+        hoverOnlyWhenSupported: true,
+    },
+    content: {
+        files: contentGlobs,
+    },
     theme: {
         extend: {
             fontFamily: {
@@ -32,5 +40,6 @@ export default {
             }
         }
     },
+    safelist: ['dark'],
     plugins: [forms, flowbitePlugin],
 };

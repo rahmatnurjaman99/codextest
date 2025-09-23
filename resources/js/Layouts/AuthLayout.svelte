@@ -1,5 +1,5 @@
 <script>
-  import Logo from '../Components/Logo.svelte';
+  import Logo from '@components/Logo.svelte';
   import { Card } from 'flowbite-svelte';
 
   export let title = '';

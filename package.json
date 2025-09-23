@@ -2,27 +2,32 @@
   "name": "codex-cms",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "@inertiajs/inertia": "^0.11.1",
-    "@inertiajs/svelte": "^1.0.0",
-    "@inertiajs/progress": "^0.2.7",
-    "axios": "^1.6.0",
-    "flowbite": "^2.2.1",
-    "flowbite-svelte": "^0.45.0",
-    "svelte": "^4.2.0"
+    "@inertiajs/inertia": "^0.12.0",
+    "@inertiajs/svelte": "^2.0.0",
+    "@inertiajs/progress": "^0.2.9",
+    "axios": "^1.7.4",
+    "flowbite": "^3.0.0",
+    "flowbite-svelte": "^0.48.0",
+    "svelte": "^5.0.0-next.5"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^3.0.2",
-    "@tailwindcss/forms": "^0.5.7",
-    "autoprefixer": "^10.4.14",
-    "laravel-vite-plugin": "^0.8.0",
-    "postcss": "^8.4.32",
-    "tailwindcss": "^3.4.1",
-    "vite": "^5.0.0"
+    "@sveltejs/adapter-auto": "^3.2.1",
+    "@sveltejs/kit": "^2.5.10",
+    "@sveltejs/vite-plugin-svelte": "^4.0.0-next.6",
+    "@tailwindcss/forms": "^0.6.0",
+    "autoprefixer": "^10.4.17",
+    "laravel-vite-plugin": "^1.0.2",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^4.0.0-alpha.8",
+    "vite": "^5.2.8"
   }
 }

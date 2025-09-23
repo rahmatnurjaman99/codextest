@@ -2,7 +2,7 @@
   import { Head, page } from '@inertiajs/svelte';
   import { Card, Button } from 'flowbite-svelte';
 
-  $: user = $page.props?.auth?.user ?? {};
+  const user = $derived($page.props?.auth?.user ?? {});
 </script>
 
 <Head title="Dashboard" />

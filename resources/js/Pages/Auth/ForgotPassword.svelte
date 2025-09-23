@@ -1,8 +1,8 @@
 <script>
-  import AuthLayout from '../../Layouts/AuthLayout.svelte';
+  import AuthLayout from '@layouts/AuthLayout.svelte';
   import { Button, Label, TextInput } from 'flowbite-svelte';
-  import InputError from '../../Components/InputError.svelte';
-  import AuthStatus from '../../Components/AuthStatus.svelte';
+  import InputError from '@components/InputError.svelte';
+  import AuthStatus from '@components/AuthStatus.svelte';
   import { Link, page, useForm } from '@inertiajs/svelte';
 
   const form = useForm({
@@ -13,7 +13,7 @@
     form.post('/forgot-password');
   };
 
-  $: status = $page.props?.flash?.status ?? '';
+  const status = $derived($page.props?.flash?.status ?? '');
 </script>
 
 <AuthLayout

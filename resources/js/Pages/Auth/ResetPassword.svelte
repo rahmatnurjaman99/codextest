@@ -1,7 +1,7 @@
 <script>
-  import AuthLayout from '../../Layouts/AuthLayout.svelte';
+  import AuthLayout from '@layouts/AuthLayout.svelte';
   import { Button, Label, TextInput } from 'flowbite-svelte';
-  import InputError from '../../Components/InputError.svelte';
+  import InputError from '@components/InputError.svelte';
   import { Link, page, useForm } from '@inertiajs/svelte';
 
   export let email = '';
@@ -20,7 +20,7 @@
     });
   };
 
-  $: status = $page.props?.flash?.status ?? '';
+  const status = $derived($page.props?.flash?.status ?? '');
 </script>
 
 <AuthLayout

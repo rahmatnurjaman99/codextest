@@ -12,12 +12,20 @@ export default defineConfig({
         svelte({
             compilerOptions: {
                 hydratable: true,
+                runes: true,
             },
+            hot: !process.env.VITEST,
         }),
     ],
     resolve: {
         alias: {
             '@': path.resolve(__dirname, 'resources/js'),
+            '@components': path.resolve(__dirname, 'resources/js/Components'),
+            '@layouts': path.resolve(__dirname, 'resources/js/Layouts'),
+            '@pages': path.resolve(__dirname, 'resources/js/Pages'),
         },
+    },
+    optimizeDeps: {
+        include: ['flowbite-svelte'],
     },
 });
