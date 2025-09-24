@@ -1,0 +1,33 @@
+{
+  "name": "codex-cms",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@inertiajs/inertia": "^0.12.0",
+    "@inertiajs/svelte": "^2.0.0",
+    "@inertiajs/progress": "^0.2.9",
+    "axios": "^1.7.4",
+    "flowbite": "^3.0.0",
+    "flowbite-svelte": "^0.48.0",
+    "svelte": "^5.0.0-next.5"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "^3.2.1",
+    "@sveltejs/kit": "^2.5.10",
+    "@sveltejs/vite-plugin-svelte": "^4.0.0-next.6",
+    "@tailwindcss/forms": "^0.6.0",
+    "autoprefixer": "^10.4.17",
+    "laravel-vite-plugin": "^1.0.2",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^4.0.0-alpha.8",
+    "vite": "^5.2.8"
+  }
+}
